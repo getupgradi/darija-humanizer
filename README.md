@@ -12,6 +12,8 @@ A Claude skill that makes Moroccan Darija written by AI sound like a real Morocc
 
 Ask any AI to write "in Darija" and you usually get Modern Standard Arabic (fos7a) with a few Darija words on top, English sentences translated word for word, Egyptian or Gulf words, and Arabizi spelled like fos7a ("t2khir", "ra2yek"). Moroccans spot it in one line. For a seller or a creator, that line costs trust.
 
+![What it fixes](images/what-it-fixes.png)
+
 ## What it does
 
 When Claude writes or edits Darija, the skill makes it:
@@ -32,6 +34,8 @@ It keeps every fact, price and promise, and follows your script: Arabic stays Ar
 
 **After:**
 > Salam khouya, sme7 lina bzaf, la commande dyalk t3ettlat b jouj iyam. Ghadi twslek ghedda wla b3d ghedda inchallah. Choukran 3la sbrek 🙏
+
+![Install](images/install.png)
 
 ## Install
 
